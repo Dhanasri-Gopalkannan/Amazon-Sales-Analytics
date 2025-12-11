@@ -1,0 +1,28 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Postgresql",
+            "database": "postgres",
+            "username": "postgres",
+            "password": "Satishsri228@",
+            "connectionTimeout": 30
+        },
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Amazon",
+            "database": "amazon_india_sales",
+            "username": "postgres",
+            "password": "Satishsri228@",
+            "connectionTimeout": 30
+        }
+    ]
+}
